@@ -1,0 +1,4 @@
+interface:
+  display_name: "ADK v2 Tutor"
+  short_description: "Вивчай ADK Go і kagent на практиці за матеріалами курсу"
+  default_prompt: "Використай $adkv2-tutor, щоб почати перший урок із коротким поясненням і практичною вправою."
